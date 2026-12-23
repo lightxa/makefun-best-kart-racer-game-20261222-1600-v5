@@ -1,0 +1,48 @@
+/* Lantern Canyon Kart Cup page shell: the canvas is the whole game. */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #2b160f;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 12px;
+  background:
+    radial-gradient(1100px 520px at 50% -8%, #8a3b1d 0%, rgba(138, 59, 29, 0) 62%),
+    linear-gradient(180deg, #3a1d12 0%, #241009 100%);
+}
+
+#stage {
+  width: min(1280px, 100%);
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 18px;
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.55),
+    0 0 0 3px rgba(255, 205, 130, 0.22);
+  background: #f2c078;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#fallback {
+  color: #ffe9c4;
+  text-align: center;
+  padding: 48px 20px;
+}
